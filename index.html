@@ -16,7 +16,7 @@
   </head>
   <body class="min-h-screen bg-base-200">
     <!-- Header -->
-    <header class="navbar bg-base-100 shadow">
+    <header class="navbar bg-base-100 shadow sticky top-0 z-50">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -24,10 +24,18 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
             </svg>
           </div>
-          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] mt-3 w-52 p-2 shadow absolute left-0">
             <li><a>Home</a></li>
             <li><a>About</a></li>
-            <li><a>Services</a></li>
+            <li>
+              <details>
+                <summary>Services</summary>
+                <ul>
+                  <li><a>Web Design</a></li>
+                  <li><a>Development</a></li>
+                </ul>
+              </details>
+            </li>
             <li><a>Contact</a></li>
           </ul>
         </div>
